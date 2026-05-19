@@ -6,7 +6,7 @@
   "description": "Disables logging of chat messages",
   "authors": ["Fozeton"],
   "contact": {
-    "sources": "https://github.com/SakaPati"
+    "sources": "https://github.com/SakaPati/NoLogMessage"
   },
   "license": "GPL-3.0",
   "icon": "assets/icon.png",
